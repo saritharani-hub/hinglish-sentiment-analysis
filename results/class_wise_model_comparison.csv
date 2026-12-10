@@ -1,0 +1,7 @@
+Model,Sentiment,precision,recall,f1_score,support
+LSTM,Negative,0.32,0.67,0.43,86
+LSTM,Neutral,0.71,0.55,0.62,293
+LSTM,Positive,0.62,0.52,0.57,203
+GRU,Negative,0.35,0.69,0.47,86
+GRU,Neutral,0.72,0.62,0.67,293
+GRU,Positive,0.66,0.52,0.58,203

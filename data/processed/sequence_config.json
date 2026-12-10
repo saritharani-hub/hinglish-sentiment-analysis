@@ -1,0 +1,12 @@
+{
+    "max_vocab_size": 10000,
+    "actual_vocab_size": 7506,
+    "max_sequence_length": 50,
+    "pad_id": 0,
+    "unk_id": 1,
+    "label_mapping": {
+        "0": "Negative",
+        "1": "Neutral",
+        "2": "Positive"
+    }
+}
