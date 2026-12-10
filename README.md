@@ -110,7 +110,7 @@ A web application was developed using Streamlit.
 From the main project workspace, execute:
 
 ```bash
-python -m streamlit run ./hinglish_sentiment/app.py
+python -m streamlit run app.py
 ```
 
 The application opens in the browser at:
