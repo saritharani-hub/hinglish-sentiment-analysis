@@ -97,6 +97,18 @@ Therefore, the trained GRU model was selected for the Streamlit application.
 
 A web application was developed using Streamlit.
 
+## Application Demonstration
+
+The Streamlit application was tested with three sample Hinglish sentences:
+
+| Input Sentence | Predicted Sentiment |
+|---|---|
+| Bahut accha video hai, mujhe pasand aaya | Positive |
+| Aaj meeting hai | Neutral |
+| Mujhe yeh bilkul pasand nahi hai | Negative |
+
+The application displays the predicted sentiment, prediction confidence and class-wise probabilities.
+
 ### Application Features
 
 - Enter a Hinglish sentence.
