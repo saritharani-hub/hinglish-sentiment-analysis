@@ -12,6 +12,18 @@ The system classifies user-provided sentences into three sentiment categories:
 
 Two deep learning models, Long Short-Term Memory (LSTM) and Gated Recurrent Unit (GRU), were developed and evaluated. A Streamlit web application was created using the trained Bidirectional GRU model.
 
+## Application Screenshots
+
+The Streamlit application predicts sentiment from Hinglish text and displays the predicted class and confidence.
+
+### Positive Sentiment
+![Positive Sentiment](screenshots/Screenshot%202026-12-09%20232927.png)
+
+### Neutral Sentiment
+![Neutral Sentiment](screenshots/Screenshot%202026-12-09%20233023.png)
+
+### Negative Sentiment
+![Negative Sentiment](screenshots/Screenshot%202026-12-09%20233107.png)
 ## 2. Dataset Information
 
 **Dataset:** IIITH Codemixed Hinglish Dataset
